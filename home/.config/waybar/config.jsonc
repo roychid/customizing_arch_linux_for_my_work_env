@@ -1,0 +1,89 @@
+{
+  "layer": "top",
+  "position": "bottom",
+  "height": 46,
+  "margin-bottom": 8,
+  "margin-left": 14,
+  "margin-right": 14,
+  "spacing": 8,
+
+  "modules-left": [
+    "custom/launcher",
+    "custom/terminal",
+    "custom/browser",
+    "custom/files"
+  ],
+  "modules-center": [
+    "wlr/taskbar"
+  ],
+  "modules-right": [
+    "network",
+    "battery",
+    "pulseaudio",
+    "tray",
+    "custom/notifications",
+    "clock"
+  ],
+
+  "custom/launcher": {
+    "format": "",
+    "tooltip": false,
+    "on-click": "rofi -show drun"
+  },
+  "custom/terminal": {
+    "format": "",
+    "tooltip-format": "Terminal",
+    "on-click": "kitty"
+  },
+  "custom/browser": {
+    "format": "",
+    "tooltip-format": "Chromium",
+    "on-click": "chromium --ozone-platform=wayland --disable-gpu-compositing --disable-features=UsePortal"
+  },
+  "custom/files": {
+    "format": "",
+    "tooltip-format": "Dolphin Files",
+    "on-click": "dolphin"
+  },
+
+  "wlr/taskbar": {
+    "format": "{icon}",
+    "icon-size": 24,
+    "icon-theme": "Papirus-Dark",
+    "tooltip-format": "{title}",
+    "on-click": "activate",
+    "on-click-middle": "close",
+    "ignore-list": ["waybar"]
+  },
+
+  "network": {
+    "format-wifi": "",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰖪",
+    "tooltip-format": "{essid} ({signalStrength}%)",
+    "on-click": "nm-connection-editor"
+  },
+  "battery": {
+    "format": "  {capacity}%",
+    "format-charging": " {capacity}%"
+  },
+  "pulseaudio": {
+    "format": "",
+    "format-muted": "",
+    "tooltip-format": "Volume: {volume}%",
+    "on-click": "pavucontrol"
+  },
+  "tray": {
+    "icon-size": 16,
+    "spacing": 8
+  },
+  "custom/notifications": {
+    "format": "",
+    "tooltip": false,
+    "on-click": "dunstctl history-pop"
+  },
+  "clock": {
+    "format": "{:%I:%M %p\n%a, %b %d}",
+    "tooltip-format": "{:%Y-%m-%d}"
+  }
+}

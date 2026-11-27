@@ -1,0 +1,37 @@
+Window.SetBackgroundTopColor(0.031, 0.039, 0.035);
+Window.SetBackgroundBottomColor(0.031, 0.039, 0.035);
+
+logo.image = Image("logo.png");
+logo.sprite = Sprite(logo.image);
+logo.x = Window.GetWidth() / 2 - logo.image.GetWidth() / 2;
+logo.y = Window.GetHeight() / 2 - logo.image.GetHeight() / 2 - 40;
+logo.sprite.SetPosition(logo.x, logo.y, 10);
+
+bar.bg = Image("bar_bg.png");
+bar.fg = Image("bar_fg.png");
+bar.w = bar.bg.GetWidth();
+bar.h = bar.bg.GetHeight();
+bar.x = Window.GetWidth() / 2 - bar.w / 2;
+bar.y = logo.y + logo.image.GetHeight() + 50;
+bar.bgsprite = Sprite(bar.bg);
+bar.bgsprite.SetPosition(bar.x, bar.y, 5);
+bar.fgsprite = Sprite();
+bar.fgsprite.SetPosition(bar.x, bar.y, 6);
+
+fun progress_cb(duration, progress) {
+    w = Math.Int(bar.w * progress);
+    if (w < 1) w = 1;
+    bar.fgsprite.SetImage(bar.fg.Scale(w, bar.h));
+}
+Plymouth.SetBootProgressFunction(progress_cb);
+
+counter = 0;
+fun refresh_cb() {
+    counter++;
+    logo.sprite.SetOpacity(0.8 + 0.2 * Math.Sin(counter / 15));
+}
+Plymouth.SetRefreshFunction(refresh_cb);
+
+verse.image = Image("verse.png");
+verse.sprite = Sprite(verse.image);
+verse.sprite.SetPosition(Window.GetWidth() / 2 - verse.image.GetWidth() / 2, bar.y + 40, 10);

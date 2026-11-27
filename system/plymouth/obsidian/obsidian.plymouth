@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Obsidian
+Description=Emblem and green progress bar on obsidian
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/obsidian
+ScriptFile=/usr/share/plymouth/themes/obsidian/obsidian.script

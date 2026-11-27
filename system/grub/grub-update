@@ -1,0 +1,3 @@
+#!/bin/sh
+grub-mkconfig -o /boot/grub/grub.cfg
+sed -i -E '/^[[:space:]]*echo[[:space:]].*Loading (Linux|initial ramdisk)/d' /boot/grub/grub.cfg

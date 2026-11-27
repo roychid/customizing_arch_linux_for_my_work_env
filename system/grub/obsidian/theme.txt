@@ -1,0 +1,46 @@
+desktop-image: "background.png"
+desktop-color: "#0a0a0a"
+title-text: ""
+message-font: "JetBrainsMono NF Regular 18"
+message-color: "#7ce000"
+
++ boot_menu {
+    left = 383
+    top = 465
+    width = 600
+    height = 200
+    item_font = "JetBrainsMono NF Regular 18"
+    item_color = "#9fb3a3"
+    selected_item_color = "#7ce000"
+    icon_width = 32
+    icon_height = 32
+    item_icon_space = 16
+    item_height = 40
+    item_padding = 8
+    item_spacing = 8
+    selected_item_pixmap_style = "select_*.png"
+    scrollbar = false
+}
+
++ progress_bar {
+    id = "__timeout__"
+    left = 383
+    top = 684
+    width = 600
+    height = 4
+    fg_color = "#7ce000"
+    bg_color = "#1a2a1d"
+    border_color = "#1a2a1d"
+    show_text = false
+}
+
++ label {
+    left = 0
+    top = 716
+    width = 100%
+    height = 24
+    text = "UP / DOWN to select    ENTER to boot    E to edit"
+    font = "JetBrainsMono NF Regular 18"
+    color = "#3f7a1a"
+    align = "center"
+}

@@ -1,0 +1,11 @@
+[SddmGreeterTheme]
+Name=Obsidian HUD
+Description=HUD login panel in obsidian and cyber green
+Author=roychid
+Version=1.0
+Type=sddm-theme
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=obsidian-hud
+Theme-API=2.0
+QtVersion=6

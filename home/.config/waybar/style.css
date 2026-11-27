@@ -1,0 +1,74 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", "Font Awesome 6 Free", sans-serif;
+  font-size: 13px;
+  border: none;
+}
+
+window#waybar {
+  background: transparent;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+  background: rgba(10, 14, 11, 0.86);
+  color: #e6ece8;
+  border-radius: 14px;
+  border: 1px solid rgba(124, 224, 0, 0.35);
+  padding: 2px 6px;
+}
+
+#custom-launcher {
+  font-size: 19px;
+  color: #7ce000;
+  padding: 0 10px 0 8px;
+}
+
+#custom-terminal,
+#custom-browser,
+#custom-files {
+  font-size: 16px;
+  color: #b8c4bc;
+  padding: 0 10px;
+  border-radius: 8px;
+}
+
+#custom-terminal:hover,
+#custom-browser:hover,
+#custom-files:hover,
+#custom-launcher:hover {
+  background: rgba(124, 224, 0, 0.16);
+  color: #ffffff;
+}
+
+#taskbar button {
+  padding: 4px 8px;
+  margin: 2px 3px;
+  border-radius: 8px;
+  background: transparent;
+}
+
+#taskbar button.active {
+  background: rgba(124, 224, 0, 0.22);
+  border-bottom: 2px solid #7ce000;
+}
+
+#taskbar button:hover {
+  background: rgba(255, 255, 255, 0.10);
+}
+
+#network,
+#battery,
+#pulseaudio,
+#tray,
+#custom-notifications {
+  padding: 0 8px;
+  color: #d0dbd4;
+}
+
+#clock {
+  font-size: 11px;
+  font-weight: bold;
+  padding: 0 10px 0 6px;
+  color: #7ce000;
+}

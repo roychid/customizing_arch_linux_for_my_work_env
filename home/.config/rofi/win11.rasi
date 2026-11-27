@@ -1,0 +1,77 @@
+configuration {
+    modi: "drun";
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    display-drun: "";
+    drun-display-format: "{name}";
+}
+
+* {
+    background-color: transparent;
+    text-color: #e6ece8;
+    font: "JetBrainsMono Nerd Font 10";
+}
+
+window {
+    location: center;
+    width: 580px;
+    height: 410px;
+    border-radius: 16px;
+    background-color: #0a0e0bf5;
+    border: 1px;
+    border-color: #7ce00066;
+    padding: 14px;
+}
+
+mainbox {
+    spacing: 10px;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    background-color: #ffffff12;
+    border-radius: 10px;
+    padding: 8px 12px;
+    spacing: 8px;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: #7ce000;
+}
+
+entry {
+    placeholder: "Type here to search...";
+    placeholder-color: #7d8a82;
+}
+
+listview {
+    columns: 4;
+    lines: 3;
+    spacing: 8px;
+    fixed-height: true;
+    scrollbar: false;
+}
+
+element {
+    orientation: vertical;
+    padding: 8px 4px;
+    border-radius: 10px;
+    spacing: 4px;
+}
+
+element selected {
+    background-color: #7ce00033;
+    border: 1px;
+    border-color: #7ce00088;
+}
+
+element-icon {
+    size: 32px;
+    horizontal-align: 0.5;
+}
+
+element-text {
+    horizontal-align: 0.5;
+    font: "JetBrainsMono Nerd Font 9";
+}
