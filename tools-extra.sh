@@ -42,3 +42,9 @@ sudo ufw default deny incoming
 sudo ufw default allow outgoing
 sudo ufw --force enable
 sudo systemctl enable --now ufw
+
+# power management
+sudo pacman -S --needed --noconfirm tlp ethtool smartmontools
+sudo install -d /etc/tlp.d && sudo cp "$D/system/10-roy-tlp.conf" /etc/tlp.d/10-roy.conf
+sudo systemctl enable --now tlp.service
+sudo systemctl mask systemd-rfkill.service systemd-rfkill.socket

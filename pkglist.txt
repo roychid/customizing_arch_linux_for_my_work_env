@@ -94,6 +94,7 @@ rustup
 sddm
 sleuthkit
 slurp
+smartmontools
 socat
 sqlmap
 strace
@@ -102,6 +103,7 @@ tcpdump
 telegram-desktop
 testssl.sh
 timeshift
+tlp
 tmux
 tor
 torsocks
