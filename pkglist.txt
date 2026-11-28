@@ -40,7 +40,9 @@ hping
 htop
 httpie
 hydra
+hypridle
 hyprland
+hyprlock
 hyprpolkitagent
 imagemagick
 impacket
@@ -118,6 +120,7 @@ wine-mono
 wine-staging
 winetricks
 wireguard-tools
+wireplumber
 wireshark-cli
 wireshark-qt
 wl-clipboard
