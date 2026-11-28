@@ -35,3 +35,10 @@ nuclei -update-templates
 # wordlists
 mkdir -p ~/wordlists && [ -d ~/wordlists/SecLists ] || git clone --depth 1 https://github.com/danielmiessler/SecLists.git ~/wordlists/SecLists
 grep -q SECLISTS ~/.bashrc || echo 'export SECLISTS="$HOME/wordlists/SecLists"' >> ~/.bashrc
+
+# firewall
+sudo pacman -S --needed --noconfirm ufw
+sudo ufw default deny incoming
+sudo ufw default allow outgoing
+sudo ufw --force enable
+sudo systemctl enable --now ufw
