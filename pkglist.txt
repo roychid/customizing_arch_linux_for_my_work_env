@@ -75,6 +75,7 @@ npm
 openbsd-netcat
 openvpn
 os-prober
+pacman-contrib
 papirus-icon-theme
 pavucontrol
 perl-image-exiftool
@@ -100,6 +101,7 @@ sudo
 tcpdump
 telegram-desktop
 testssl.sh
+timeshift
 tmux
 tor
 torsocks
@@ -107,6 +109,7 @@ traceroute
 tree
 ttf-dejavu
 ttf-jetbrains-mono-nerd
+ufw
 unzip
 uv
 vim
