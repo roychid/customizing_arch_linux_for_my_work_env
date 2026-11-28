@@ -1,5 +1,6 @@
 7zip
 aircrack-ng
+alsa-utils
 archiso
 arp-scan
 awww
@@ -79,6 +80,8 @@ pacman-contrib
 papirus-icon-theme
 pavucontrol
 perl-image-exiftool
+pipewire-alsa
+pipewire-pulse
 plymouth
 pnpm
 pocl
