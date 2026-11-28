@@ -81,4 +81,5 @@ fi
 
 sudo plymouth-set-default-theme -R obsidian
 sudo grub-update
+bash "$D/tools-extra.sh"
 echo "Done. Reboot."
