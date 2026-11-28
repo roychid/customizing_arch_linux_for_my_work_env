@@ -31,3 +31,7 @@ pipx install git+https://github.com/Pennyw0rth/NetExec
 gem install --user-install evil-winrm
 cargo install feroxbuster --locked
 nuclei -update-templates
+
+# wordlists
+mkdir -p ~/wordlists && [ -d ~/wordlists/SecLists ] || git clone --depth 1 https://github.com/danielmiessler/SecLists.git ~/wordlists/SecLists
+grep -q SECLISTS ~/.bashrc || echo 'export SECLISTS="$HOME/wordlists/SecLists"' >> ~/.bashrc
