@@ -16,6 +16,7 @@ cp -r "$D/home/.config/." ~/.config/
 cp "$D/home/.local/bin/"* ~/.local/bin/ 2>/dev/null || true
 cp "$D/home/Pictures/"* ~/Pictures/ 2>/dev/null || true
 cp "$D/home/.bash_profile" "$D/home/.bashrc" ~/
+cp "$D/home/.zshrc" ~/ 2>/dev/null || true
 chmod +x ~/.local/bin/* 2>/dev/null || true
 
 echo "[3/6] SDDM login theme"

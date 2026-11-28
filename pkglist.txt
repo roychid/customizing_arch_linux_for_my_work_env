@@ -11,6 +11,7 @@ bettercap
 bind
 binwalk
 blueman
+bluez-utils
 brightnessctl
 btop
 chromium
@@ -27,6 +28,7 @@ eza
 fastfetch
 fd
 flameshot
+flatpak
 foremost
 fzf
 ghidra
@@ -100,6 +102,7 @@ slurp
 smartmontools
 socat
 sqlmap
+starship
 strace
 sudo
 tcpdump
@@ -119,6 +122,7 @@ unzip
 uv
 vim
 vlc
+vlc-plugins-all
 vulkan-intel
 waybar
 wget
@@ -140,3 +144,7 @@ xorg-server
 zip
 zoxide
 zram-generator
+zsh
+zsh-autosuggestions
+zsh-completions
+zsh-syntax-highlighting

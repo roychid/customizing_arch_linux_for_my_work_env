@@ -1,0 +1,40 @@
+add_newline = false
+format = "$directory$git_branch$git_status$python$nodejs$rust$cmd_duration$line_break$character"
+
+[directory]
+style = "bold #7ce000"
+truncation_length = 3
+truncate_to_repo = true
+
+[git_branch]
+symbol = "\ue0a0 "
+style = "#9fb3a3"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+style = "#e0b030"
+format = '([$all_status$ahead_behind]($style) )'
+
+[python]
+symbol = "\ue73c "
+style = "#9fb3a3"
+format = '[$symbol$version( \($virtualenv\))]($style) '
+
+[nodejs]
+symbol = "\ue718 "
+style = "#9fb3a3"
+format = '[$symbol$version]($style) '
+
+[rust]
+symbol = "\ue7a8 "
+style = "#9fb3a3"
+format = '[$symbol$version]($style) '
+
+[cmd_duration]
+min_time = 2000
+style = "#6b7d70"
+format = "[took $duration]($style) "
+
+[character]
+success_symbol = "[❯](bold #7ce000)"
+error_symbol = "[❯](bold #e0503a)"
